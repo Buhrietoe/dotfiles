@@ -2,12 +2,10 @@
 "go:github.com/Buhrietoe/httpdir" = "latest"
 "go:github.com/sheepla/gofind" = "latest"
 "go:golang.org/x/tools/gopls" = "latest"
-go = "latest"
+"npm:@earendil-works/pi-coding-agent" = "latest"
 crush = "latest"
 lazygit = "latest"
-pi = "latest"
 apm = "latest"
-opencode = "latest"
 
 [settings]
 minimum_release_age = "0s"
